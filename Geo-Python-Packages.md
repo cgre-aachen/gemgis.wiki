@@ -45,10 +45,12 @@ is meant for geoprocessing operations.
 * [scikit-learn](https://pypi.org/project/scikit-learn/) -The best and at the same time easy-to-use Python machine learning library. Regression, classification, dimensionality reductions etc
 * [sentinelhub](https://pypi.org/project/sentinelhub/) - Download and process satellite imagery in Python scripts using Sentinel Hub services.
 * [sentinelsat](https://pypi.org/project/sentinelsat/) - Search and download Copernicus Sentinel satellite images.
-not found* [ts-raster]() - ts-raster is a python package for analyzing time-series characteristics from raster data.
+not found
+* [ts-raster]() - ts-raster is a python package for analyzing time-series characteristics from raster data.
 * [shapely](https://pypi.org/project/Shapely/) can be used for manipulation and analysis of geometric objects in the Cartesian plane.
 * [urbansim](https://pypi.org/project/urbansim/) - New version of UrbanSim, a platform for modeling metropolitan real estate markets.
-* [USGS API](https://pypi.org/project/usgs-api/)- a python module for interfacing with the US Geological Survey's API.
+* [USGS API](https://pypi.org/project/usgs-api/) - a python module for interfacing with the US Geological Survey's API.
+* [UTM](https://pypi.org/project/utm/) - Bidirectional UTM-WGS84 converter for python
 * [Verde](https://pypi.org/project/verde/) - a Python library for processing spatial data and interpolating it on regular grids.
 * [whitebox](https://pypi.org/project/whitebox/)  - A Python package for advanced geospatial data analysis based on WhiteboxTools.
 * [xarray](https://pypi.org/project/xarray/) - for handling extensive image time series stacks
