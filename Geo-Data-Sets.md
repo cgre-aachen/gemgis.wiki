@@ -6,3 +6,5 @@ Link list to interesting data sets
 * [DEM 30m SRTM - Worldwide](https://www.terrestris.de/en/hoehenmodell-srtm30-wms/#) - Global 30m WMS Digital Elevation Model
 
 * [Open Street Map WMS](https://www.terrestris.de/en/openstreetmap-wms/) - Global OpenStreetMap WMS 
+
+* [Topographic Map WMS](https://www.terrestris.de/en/topographic-wms/) - Global Topographic Map WMS
