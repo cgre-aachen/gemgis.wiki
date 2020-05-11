@@ -4,3 +4,5 @@ Link list to interesting data sets
 *  [Natural Earth: Country shapes, outlines, different kinds of thematic data sets](http://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
 
 * [DEM 30m SRTM - Worldwide](https://www.terrestris.de/en/hoehenmodell-srtm30-wms/#) - Global 30m WMS Digital Elevation Model
+
+* [Open Street Map WMS](https://www.terrestris.de/en/openstreetmap-wms/)
