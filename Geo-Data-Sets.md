@@ -8,3 +8,5 @@ Link list to interesting data sets
 * [Open Street Map WMS](https://www.terrestris.de/en/openstreetmap-wms/) - Global OpenStreetMap WMS 
 
 * [Topographic Map WMS](https://www.terrestris.de/en/topographic-wms/) - Global Topographic Map WMS
+
+* [OSM Overlay WMS](https://www.terrestris.de/en/osm-overlay-wms/) - Global OSM WMS Overlay
