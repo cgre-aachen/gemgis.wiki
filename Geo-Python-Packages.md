@@ -4,7 +4,7 @@
 * [ArcPy](https://pro.arcgis.com/de/pro-app/arcpy/get-started/what-is-arcpy-.htm) -
 is meant for geoprocessing operations. 
 
-*[Cartopy](https://scitools.org.uk/cartopy/docs/latest/) - Cartopy is a Python package designed for geospatial data processing in order to produce maps and other geospatial data analyses.
+* [Cartopy](https://scitools.org.uk/cartopy/docs/latest/) - Cartopy is a Python package designed for geospatial data processing in order to produce maps and other geospatial data analyses.
 * [dask-rasterio](https://github.com/dymaxionlabs/dask-rasterio)- Read and write rasters in parallel using Rasterio and Dask.
 * [descartes](https://pypi.org/project/descartes/)- Enables plotting of shapely geometries as matplotlib paths/ patches. Also a dependency for the geometry plotting functions of geopandas.
 * [earthengine-api](https://anaconda.org/conda-forge/earthengine-api)  - The Earth Engine Python API allows developers to interact with Google Earth Engine.
