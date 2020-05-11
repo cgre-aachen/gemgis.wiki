@@ -22,6 +22,7 @@ is meant for geoprocessing operations.
 * [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) - Use Mapbox GL JS to visualize data in a Python Jupyter notebook.
 * [networkx](https://pypi.org/project/networkx/) - To work with networks.
 * [OSMnet](https://pypi.org/project/osmnet/) - Tools for the extraction of OpenStreetMap street network data.
+* [OWSLib](https://geopython.github.io/OWSLib/) - OWSLib is a Python package for client programming with Open Geospatial Consortium (OGC) web service (hence OWS) interface standards, and their related content models.
 * [pandana](https://pypi.org/project/pandana/) - Pandas Network Analysis - dataframes of network queries, quickly.
 * [Peartree](https://github.com/kuanb/peartree) - Peartree: A library for converting transit data into a directed graph for network analysis.
 * [pygdal](https://pypi.org/project/pygdal/) - Virtualenv and setuptools friendly version of standard GDAL python bindings.
