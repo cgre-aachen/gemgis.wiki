@@ -11,15 +11,12 @@ is meant for geoprocessing operations.
 * [EarthPy](https://github.com/earthlab/earthpy) - a python package that makes it easier to plot and work with spatial raster and vector data.
 * [Fiona](https://pypi.org/project/Fiona/)  can let you read/write geospatial data formats.
 * [folium](https://pypi.org/project/folium/) -Lets you visualize spatial data on interactive leaflet maps.
-* [GDAL](https://pypi.org/project/GDAL/) - a translator library for raster and vector geospatial data formats.
-* [geeup](https://github.com/samapriya/geeup) - Simple CLI for Earth Engine Uploads.
 * [geojson-area](https://github.com/scisco/area) - Calculate the area inside of any GeoJSON geometry. This is a port of Mapbox's geojson-area for Python.
 * [geojsonio](https://github.com/jwass/geojsonio.py) - Open GeoJSON data on geojson.io from Python.
 * [GeoPandas](https://pypi.org/project/geopandas/) has Python tools for geographic data.
-* [GIPPY](https://pypi.org/project/gippy/) - Geospatial Image Processing for Python.[further info](https://gippy.readthedocs.io/en/latest/)
+
 * [gpdvega](https://pypi.org/project/gpdvega/) - gpdvega is a bridge between GeoPandas and Altair that allows to seamlessly chart geospatial data.
 
-* [lidar](https://pypi.org/project/lidar/) - lidar is a toolset for terrain and hydrological analysis using digital elevation models (DEMs).
 
 * [mapboxgl-jupyter](https://github.com/mapbox/mapboxgl-jupyter) - Use Mapbox GL JS to visualize data in a Python Jupyter notebook.
 * [networkx](https://pypi.org/project/networkx/) - To work with networks.
@@ -27,7 +24,7 @@ is meant for geoprocessing operations.
 * [OWSLib](https://geopython.github.io/OWSLib/) - OWSLib is a Python package for client programming with Open Geospatial Consortium (OGC) web service (hence OWS) interface standards, and their related content models.
 * [pandana](https://pypi.org/project/pandana/) - Pandas Network Analysis - dataframes of network queries, quickly.
 * [Peartree](https://github.com/kuanb/peartree) - Peartree: A library for converting transit data into a directed graph for network analysis.
-* [pygdal](https://pypi.org/project/pygdal/) - Virtualenv and setuptools friendly version of standard GDAL python bindings.
+
 * [pygis](https://pypi.org/project/pygis/) - pygis is a collection of Python snippets for geospatial analysis.
 * [pymap3d](https://pypi.org/project/pymap3d/) - Python 3D coordinate conversions for geospace ecef enu eci.
 * [Pyncf](https://github.com/karimbahgat/pyncf) - Pure Python NetCDF file reading and writing.
@@ -35,12 +32,6 @@ is meant for geoprocessing operations.
 * [PySAL](https://pypi.org/project/pysal/) - For all your spatial econometrics needs.
 * [PyShp](https://code.google.com/archive/p/pyshp/) - For reading and writing shapefiles.
 
-* [rasterio](https://pypi.org/project/rasterio/)  - employs GDAL under the hood for file I/O and raster formatting.
-* [rasterstats](https://pypi.org/project/rasterstats/) - Python module for summarizing geospatial raster datasets based on vector geometries.
-* [rio-cogeo](https://pypi.org/project/rio-cogeo/) - CloudOptimized GeoTIFF creation plugin for rasterio.
-* [rio-color](https://pypi.org/project/rio-color/) - Color correction plugin for rasterio.
-* [rio-hist](https://pypi.org/project/rio-hist/) - Histogram matching plugin for rasterio.
-* [rio-tiler](https://pypi.org/project/rio-tiler/) - Get mercator tile from landsat, sentinel or other AWS hosted raster.
 * [RSGISLib](https://www.rsgislib.org/) - a set of remote sensing tools for raster processing and analysis.
 * [Rtree](https://pypi.org/project/Rtree/) - For efficiently querying spatial data.
 
@@ -58,6 +49,34 @@ not found
 * [whitebox](https://pypi.org/project/whitebox/)  - A Python package for advanced geospatial data analysis based on WhiteboxTools.
 * [xarray](https://pypi.org/project/xarray/) - for handling extensive image time series stacks
 
+
+
+***
+new added 
+
+* [momepy](https://github.com/martinfleis/momepy)Momepy is a library for quantitative analysis of urban form - urban morphometrics. It is built on top of GeoPandas, PySAL and networkX.
+* [PyGeos](https://github.com/pygeos/pygeos)
+* [plotly express](https://github.com/plotly/plotly_express)
+* [GeoFeather](https://pypi.org/project/geofeather/)
+* [Kepler GL](https://pypi.org/project/keplergl/)
+* [cuSpatial](https://github.com/rapidsai/cuspatial)
+* [GeoPy](https://pypi.org/project/geopy/)
+* [geoalchemy](https://pypi.org/project/GeoAlchemy2/) requires SQLAlchemy
+* [mapnik](https://github.com/mapnik/mapnik/wiki/Mapnik-Installation)
+***
+Sorted out:
+
+* [GDAL](https://pypi.org/project/GDAL/) - a translator library for raster and vector geospatial data formats.
+* [geeup](https://github.com/samapriya/geeup) - Simple CLI for Earth Engine Uploads.
+* [GIPPY](https://pypi.org/project/gippy/) - Geospatial Image Processing for Python.[further info](https://gippy.readthedocs.io/en/latest/)
+* [lidar](https://pypi.org/project/lidar/) - lidar is a toolset for terrain and hydrological analysis using digital elevation models (DEMs).
+* [rasterio](https://pypi.org/project/rasterio/)  - employs GDAL under the hood for file I/O and raster formatting.
+* [rasterstats](https://pypi.org/project/rasterstats/) - Python module for summarizing geospatial raster datasets based on vector geometries.
+* [rio-cogeo](https://pypi.org/project/rio-cogeo/) - CloudOptimized GeoTIFF creation plugin for rasterio.
+* [rio-color](https://pypi.org/project/rio-color/) - Color correction plugin for rasterio.
+* [rio-hist](https://pypi.org/project/rio-hist/) - Histogram matching plugin for rasterio.
+* [rio-tiler](https://pypi.org/project/rio-tiler/) - Get mercator tile from landsat, sentinel or other AWS hosted raster.
+* [pygdal](https://pypi.org/project/pygdal/) - Virtualenv and setuptools friendly version of standard GDAL python bindings.
 ***
 This list is transcribed from [Python-Geospatial](https://github.com/giswqs/python-geospatial), [this article](https://medium.com/@chrieke/essential-geospatial-python-libraries-5d82fcc38731) and [GIS-Geography](https://gisgeography.com/python-libraries-gis-mapping/)
 
