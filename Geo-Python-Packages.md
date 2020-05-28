@@ -40,7 +40,6 @@ is meant for geoprocessing operations.
 * [sentinelhub](https://pypi.org/project/sentinelhub/) - Download and process satellite imagery in Python scripts using Sentinel Hub services.
 * [sentinelsat](https://pypi.org/project/sentinelsat/) - Search and download Copernicus Sentinel satellite images.
 not found
-* [ts-raster]() - ts-raster is a python package for analyzing time-series characteristics from raster data.
 * [shapely](https://pypi.org/project/Shapely/) can be used for manipulation and analysis of geometric objects in the Cartesian plane.
 * [urbansim](https://pypi.org/project/urbansim/) - New version of UrbanSim, a platform for modeling metropolitan real estate markets.
 * [USGS API](https://pypi.org/project/usgs-api/) - a python module for interfacing with the US Geological Survey's API.
