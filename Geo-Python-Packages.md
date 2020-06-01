@@ -80,3 +80,7 @@ Sorted out:
 This list is transcribed from [Python-Geospatial](https://github.com/giswqs/python-geospatial), [this article](https://medium.com/@chrieke/essential-geospatial-python-libraries-5d82fcc38731) and [GIS-Geography](https://gisgeography.com/python-libraries-gis-mapping/)
 
 ***
+
+Another interesting article about GIS in Jupyter Notebooks:
+
+[Interactive GIS in Jupyter with ipyleaflet](https://blog.jupyter.org/interactive-gis-in-jupyter-with-ipyleaflet-52f9657fa7a)
