@@ -1,3 +1,13 @@
+### Discussion on Transform2020
+
+In the discussion on the Transform2020 conference, two packages were highly suggested to investigate further:
+
+* geopandas
+* rasterio
+
+More soon...
+
+
 ###  Here is a list of different Python Packages that can process spatial data:
 
 * [ArcGIS Python API](https://developers.arcgis.com/python/guide/overview-of-the-arcgis-api-for-python/)- Esri's Python library for working with maps and geospatial data, powered by web GIS.
